@@ -1,2 +1,12 @@
+# Executables
+*.exe
+
+# Metadata
 *.aliases
 *.lvlps
+*.lvprojstate
+.cache/
+*.UserState
+
+# Builds
+dist/

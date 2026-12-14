@@ -1,0 +1,9 @@
+{
+  "order": 50,
+  "name": "Pop-Up (SVG)",
+  "bar": "#F472B6",
+  "blurb": "Customized LabVIEW pop-up dialogs with scalable SVG images for instructions, warnings, and attention-grabbing feedback.",
+  "meta": "VIPM package",
+  "github": "https://github.com/danielcoons/tsc-pop-up-svg",
+  "vipm": "https://www.vipm.io/package/tsc_lib_tsc_pop_up_svg/"
+}

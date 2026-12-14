@@ -1,0 +1,22 @@
+name: Bug Report
+description: File a structured report for an application defect.
+title: "[BUG]: "
+labels: ["bug", "triage"]
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Exactly what steps trigger the application defect?
+      value: |
+        1. Navigate to...
+        2. Click on...
+        3. Observe error...
+    validations:
+      required: true
+  - type: textarea
+    id: expected-vs-actual
+    attributes:
+      label: Expected vs. Actual Behavior
+    validations:
+      required: true

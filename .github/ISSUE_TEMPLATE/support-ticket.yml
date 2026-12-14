@@ -1,0 +1,29 @@
+name: Application Support Request
+description: Request help with configuration, access, or general application issues.
+title: "[SUPPORT]: "
+labels: ["support", "triage"]
+body:
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Affected Environment
+      options:
+        - Development (DEV)
+        - User Acceptance Testing (UAT)
+        - Production (PROD)
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Issue Description
+      description: Provide a clear summary of what you are experiencing.
+    validations:
+      required: true
+  - type: input
+    id: users-affected
+    attributes:
+      label: Impact
+      placeholder: e.g., Single user, entire department, specific client team
+    validations:
+      required: true
