@@ -1,6 +1,6 @@
 # Source layout: docs/pages/content/ for Markdown, docs/pages/assets/images/ for documentation images,
 # and toolkit.json at the repository root for the generated site tile.
-#   tsc-pop-up-svg     : TOOLKIT=pop-up-svg
+#   pop-up-svg     : TOOLKIT=pop-up-svg
 name: Publish docs to site
 on:
   push:
@@ -12,7 +12,7 @@ concurrency:
   cancel-in-progress: false
 env:
   SITE_REPO: danielcoons/landing-page   # <owner>/<site repo name>
-  TOOLKIT: tsc-pop-up-svg
+  TOOLKIT: pop-up-svg
 jobs:
   publish:
     runs-on: ubuntu-latest
