@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 - Future features to include
 
+## [1.1.0] - 12.14.2026
+### Added
+- Added workflow to publish documentation to public site
+
+### Changed
+- Folder Structure updated
+
 ## [1.0.0] - 10.17.2025
 ### Added
 - Released the tool as a public, open-source project
