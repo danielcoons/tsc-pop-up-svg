@@ -9,7 +9,7 @@ The TSC Pop-Up (SVG) library lets LabVIEW developers create customized pop-up di
 
 Install the VIP package from [VIPM](https://www.vipm.io/package/tsc_lib_tsc_pop_up_svg/). The core [TSC Pop-Up package](https://www.vipm.io/package/tsc_lib_tsc_pop_up/) is the parent project.
 
-![Paint!](/assets/pop-up-svg/images/paint-icon.svg)
+![Paint!](/assets/pop-up-svg/images/colors.svg)
 
 ## Pop-up family
 
