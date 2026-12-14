@@ -27,7 +27,7 @@ jobs:
         run: |
           mkdir -p "site-repo/site/content/$TOOLKIT" "site-repo/site/assets/$TOOLKIT/images"
           rsync -a --delete docs/pages/content/ "site-repo/site/content/$TOOLKIT/"
-          install -m 644 toolkit.json "site-repo/site/content/$TOOLKIT/toolkit.json"
+          install -m 644 docs/toolkit.json "site-repo/site/content/$TOOLKIT/toolkit.json"
           rsync -a --delete docs/pages/assets/images/ "site-repo/site/assets/$TOOLKIT/images/"
       - name: Commit and push
         working-directory: site-repo
