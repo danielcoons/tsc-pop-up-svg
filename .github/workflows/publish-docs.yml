@@ -5,7 +5,7 @@ name: Publish docs to site
 on:
   push:
     branches: [main]
-    paths: ['docs/pages/content/**', 'docs/pages/assets/images/**', 'toolkit.json', '.github/workflows/publish-docs.yml']
+    paths: ['docs/pages/content/**', 'docs/pages/assets/images/**', 'docs/toolkit.json', '.github/workflows/publish-docs.yml']
   workflow_dispatch:
 concurrency:
   group: publish-docs
