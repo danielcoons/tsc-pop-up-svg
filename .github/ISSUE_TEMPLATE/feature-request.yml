@@ -1,0 +1,45 @@
+name: Feature Request
+description: Propose a new capability, enhancement, or integration for the application.
+title: "[FEATURE]: "
+labels: ["enhancement", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### Submit an Application Enhancement Request
+        Please fill out this form to help our product team evaluate, prioritize, and scope your request.
+  - type: textarea
+    id: business-case
+    attributes:
+      label: Business Case & Problem Statement
+      description: What problem are you trying to solve, or what business value does this add?
+      placeholder: "e.g., Currently, the team spends 3 hours manually exporting data because..."
+    validations:
+      required: true
+  - type: textarea
+    id: proposed-solution
+    attributes:
+      label: Proposed Solution / Desired Behavior
+      description: Describe exactly what you want the application to do.
+      placeholder: "e.g., We need an 'Export to CSV' button added to the main dashboard view..."
+    validations:
+      required: true
+  - type: dropdown
+    id: priority-level
+    attributes:
+      label: Requested Priority
+      description: Select the impact level this feature will have on your daily operations.
+      options:
+        - "Low (Nice to have, manual workarounds exist)"
+        - "Medium (Significantly improves efficiency or user experience)"
+        - "High (Critical block to a major business process or upcoming deadline)"
+    validations:
+      required: true
+  - type: input
+    id: target-timeline
+    attributes:
+      label: Target Timeline / Hard Deadlines
+      description: Is this required for a specific client launch, regulatory change, or corporate milestone?
+      placeholder: "e.g., Required by Q3 for the compliance audit"
+    validations:
+      required: false
