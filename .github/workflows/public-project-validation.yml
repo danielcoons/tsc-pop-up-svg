@@ -28,21 +28,18 @@ jobs:
           $vipb = Join-Path $env:GITHUB_WORKSPACE 'build/TSC Pop-Up (SVG).vipb'
           $vipc = Join-Path $env:GITHUB_WORKSPACE 'build/TSC Pop-Up (SVG).vipc'
 
-          # Validate VIPB
           if (-not (Test-Path -LiteralPath $vipb -PathType Leaf)) {
             throw "Required VIPB is missing: $vipb"
           }
 
           Write-Host "Found VIPB: $vipb"
 
-          # Validate VIPC archive
           if (-not (Test-Path -LiteralPath $vipc -PathType Leaf)) {
             throw "Required VIPC is missing: $vipc"
           }
 
           Write-Host "Found VIPC: $vipc"
 
-          # A VIPC is a ZIP archive, not a plain XML file.
           Add-Type -AssemblyName System.IO.Compression
 
           $archive = [System.IO.Compression.ZipFile]::OpenRead($vipc)
